@@ -42,7 +42,7 @@ jobs:
         with:
           push: true
           tags: |
-            ${{ secrets.DOCKERHUB_USERNAME }}/node-app-26-12:{{ github.sha }}
+            ${{ secrets.DOCKERHUB_USERNAME }}/node-app-26-12:${{ github.sha }}
             ${{ secrets.DOCKERHUB_USERNAME }}/node-app-26-12:latest
 
 
